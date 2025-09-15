@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "checkJs": false,
+    "strict": false,
+    "baseUrl": "./src",
+    "types": ["node", "vite/client"]
+  },
+  "include": ["src", "src/types", "daisyui.d.ts"],
+  "exclude": ["node_modules", "dist"]
+}
